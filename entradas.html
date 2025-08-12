@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entradas - Aura</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="entradas.css">
+    <link rel="icon" type="imagen" href="/imagenes/aura-logo.png">
+</head>
+
+<body>
+    <header>
+        <img src='/imagenes/aura-logo.png' alt="Logo" class="Logo">
+        <nav class="entradas-navbar">
+            <input type="checkbox" id="toggle-menu">
+            <label for="toggle-menu" class="menu-icon"><i class="fa-solid fa-bars"></i></label>
+
+            <ul class="navbar-list">
+                <li><a href="index.html#Sobre-nosotros" class="navbar-link">Sobre nosotros</a></li>
+                <li><a href="index.html#Galeria" class="navbar-link">Galería</a></li>
+                <li><a href="index.html#contacto" class="navbar-link">Contacto</a></li>
+                <li class="active"><a href="entradas.html" class="navbar-link">Entradas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-entradas">
+        <section class="form-container">
+            <h1>AURA</h1>
+            <p>Compra tu entrada</p>
+
+            <form class="form-entradas">
+                <input type="text" placeholder="Nombre y apellido" required>
+                <input type="email" placeholder="Email" required>
+                <input type="date" placeholder="Escoje una fecha" required>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+
+</html>

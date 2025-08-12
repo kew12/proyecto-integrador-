@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aura</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="aura-logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="icon" type="imagen" href="/imagenes/aura-logo.png">
+</head>
+
+<body>
+    <header>
+        <img src='/imagenes/aura-logo.png' alt="Logo" class="Logo">
+        <nav class="navbar">
+            <input type="checkbox" id="toggle-menu">
+            <label for="toggle-menu" class="menu-icon"><i class="fa-solid fa-bars"></i></label>
+
+            <ul class="navbar-list">
+                <li><a href="#about-section" class="navbar-link">Sobre nosotros</a></li>
+                <li><a href="#Galeria" class="navbar-link">Galería</a></li>
+                <li><a href="#contacto" class="navbar-link">Contacto</a></li>
+                <li><a href="entradas.html" class="navbar-link">Entradas</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>AURA</h1>
+        <p class="subtitulo-main">Un espacio donde el arte y la emoción se encuentran</p>
+    </main>
+
+    <section id="about-section">
+        <h2 class="about-title">¿Qué es Aura?</h2>
+
+        <div class="about-content">
+            <img src="/imagenes/section-foto.jpg" alt="persona en galería de arte" class="about-image">
+
+            <p class="about-text">
+                <strong>Aura</strong> es un museo que propone una experiencia distinta: no solo ver el arte, sino
+                sentirlo.
+                Nos enfocamos en obras que generan atmósferas, emociones y silencios.<br><br>
+                Nuestro espacio reúne colecciones impresionistas, contemporáneas y sensoriales, creando un recorrido que
+                busca conectar lo visual con lo interior.
+            </p>
+        </div>
+    </section>
+    <section id="Galeria">
+        <h2>GALERÍA</h2>
+        <section class="galeria-grid">
+            <article>
+                <img src="/imagenes/impresionismo.jpg" alt="Impresionismo, Sol Naciente">
+                <h3>IMPRESIONISMO, SOL NACIENTE</h3>
+                <em>Claude Monet</em>
+                <p>La noche no como oscuridad, sino como fuerza viva. El alma del artista en un cielo en espiral.</p>
+                <button>Explora</button>
+            </article>
+
+            <article>
+                <img src="/imagenes/noche-estrellada.jpg" alt="La Noche Estrellada">
+                <h3>LA NOCHE ESTRELLADA</h3>
+                <em>Vincent van Gogh</em>
+                <p>Una escena que captura la luz y el instante. Un amanecer que no se explica, se siente.</p>
+                <button>Explora</button>
+            </article>
+
+            <article>
+                <img src="/imagenes/el-beso.jpg" alt="El Beso">
+                <h3>EL BESO</h3>
+                <em>Gustav Klimt</em>
+                <p>El oro como piel. El amor como ritual. Una imagen que no se mira: se contempla.</p>
+                <button>Explora</button>
+            </article>
+
+            <article>
+                <img src="/imagenes/composición-VIII.jpg" alt="Composición VIII">
+                <h3>COMPOSICIÓN VIII</h3>
+                <em>Wassily Kandinsky</em>
+                <p>Colores que suenan. Formas que vibran. Kandinsky transforma lo visual en sinfonía.</p>
+                <button>Explora</button>
+            </article>
+
+            <article>
+                <img src="/imagenes/frida-portaretrato.jpg" alt="Autorretrato con Collar de Espinas">
+                <h3>AUTORRETRATO CON COLLAR DE ESPINAS</h3>
+                <em>Frida Kahlo</em>
+                <p>El dolor hecho imagen. La mirada fija. La identidad que se vuelve arte, símbolo y fuerza.</p>
+                <button>Explora</button>
+            </article>
+        </section>
+    </section>
+
+    <section id="contacto">
+        <h2>CONTACTO</h2>
+        <form class="form-contacto">
+            <input type="text" placeholder="Nombre" required>
+            <input type="email" placeholder="Correo electronico" required>
+            <textarea placeholder="Mensaje" rows="4" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <section class="ubi">
+        <figure>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.437681556255!2d-58.38155998477054!3d-34.6036848804595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccacb1c4c4d37%3A0x2d1b0c2b1a1e4f5!2sAv.%20de%20las%20Artes%20123%2C%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1700000000000"
+                allowfullscreen="" loading="lazy">
+            </iframe>
+        </figure>
+
+        <aside>
+            <h2>Ubicación</h2>
+            <p>Av de las Artes 123<br>Buenos Aires</p>
+            <p>(011) 123-45678</p>
+            <p>info@aura.com</p>
+        </aside>
+    </section>
+
+    <footer>
+        <section class="footer-logo">
+            <img src="/imagenes/aura-logo.png" alt="Logo Aura">
+            <span>AURA</span>
+        </section>
+        <address class="footer-contacto">
+            <p>Av. de las Artes 123</p>
+            <p>(011) 123-45678</p>
+        </address>
+    </footer>
+
+</body>
+
+</html>
